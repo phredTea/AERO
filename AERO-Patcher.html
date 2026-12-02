@@ -95,7 +95,7 @@ button,input,select,textarea{font:inherit}
 
 /* ── Sidebar icon micro-animations ── */
 @keyframes _gust-pulse   { 0%,100%{transform:scale(1)}  50%{transform:scale(1.22)} }
-@keyframes _gust-spin    { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+@keyframes _gust-spin    { {transform:rotate(0deg)} to{transform:rotate(360deg)} }
 @keyframes _gust-spinrev { from{transform:rotate(0deg)} to{transform:rotate(-360deg)} }
 @keyframes _gust-bob     { 0%,100%{transform:translateY(0)}  40%{transform:translateY(-4px)} 70%{transform:translateY(2px)} }
 @keyframes _gust-shake   { 0%,100%{transform:rotate(0)}  20%{transform:rotate(-12deg)} 50%{transform:rotate(12deg)} 75%{transform:rotate(-7deg)} }
@@ -353,7 +353,7 @@ button,input,select,textarea{font:inherit}
         </div>
       </div>
       <div class="preset-card-body">
-        <div class="preset-card-desc">Download the latest unmodified AERO source directly from the official GitHub repository with no custom patches applied. The most stable version of AERO, and the team at Nautilus Labs's recommended build.</div>
+        <div class="preset-card-desc">Download the latest unmodified AERO source directly from the official GitHub repository with no custom patches applied. The most stable version of AERO, and KatsuDev's recommended build.</div>
       </div>
       <div class="preset-card-footer">
         <button class="preset-dl-btn primary" id="presetBaseBtn" onclick="downloadBaseGUST()"><i class="fas fa-download"></i> Download Base AERO</button>
@@ -1184,7 +1184,7 @@ document.getElementById('pasteSourceBtn').addEventListener('click', () => {
       </div>
       <p style="font-size:12px;color:var(--tx3);line-height:1.6;">
         Download <code style="background:var(--bg3);padding:1px 5px;border-radius:4px;">index.html</code> from
-        <a href="https://github.com/phredTea/AERO" target="_blank" style="color:var(--ac)">github.com/nautilus-os/GUST</a>
+        <a href="https://github.com/phredTea/AERO" target="_blank" style="color:var(--ac)">github.com/phredTea</a>
         then paste the full file contents below.
       </p>
       <textarea id="pasteModalInput" placeholder="Paste the full AERO HTML here…"
@@ -1697,8 +1697,8 @@ const patcherTutSteps = [
   {
     target: null,
     icon: '<i class="fas fa-wind"></i>',
-    title: 'Welcome to GUST Patcher',
-    body: 'Build a custom version of GUST with only the features you want. This quick tour covers all the key controls.',
+    title: 'Welcome to AERO Patcher',
+    body: 'Build a custom version of AERO with only the features you want. This quick tour covers all the key controls.',
     pos: 'center'
   },
   {
@@ -1713,34 +1713,34 @@ const patcherTutSteps = [
     target: '#reloadSourceBtn',
     icon: '<i class="fas fa-rotate-right"></i>',
     title: 'Refresh Source',
-    body: 'Fetches the latest GUST source from GitHub. Also resets all checkboxes back to the default base GUST configuration.',
+    body: 'Fetches the latest AERO source from GitHub. Also resets all checkboxes back to the default base AERO configuration.',
     pos: 'below'
   },
   {
     target: '#pasteSourceBtn',
     icon: '<i class="fas fa-paste"></i>',
     title: 'Paste Source',
-    body: 'Can\'t fetch automatically? Paste the raw GUST HTML here manually. Download it from GitHub and paste the whole file in.',
+    body: 'Can\'t fetch automatically? Paste the raw AERO HTML here manually. Download it from GitHub and paste the whole file in.',
     pos: 'below'
   },
   {
     target: '#githubBtn',
     icon: '<i class="fab fa-github"></i>',
     title: 'GUST on GitHub',
-    body: "GUST is fully open source, and you can view GUST's full source code, report issues, or download GUST directly from the GitHub repository. If you like this project, please leave a star on the repository!",
+    body: "AERO is fully open source, and you can view AERO's full source code, report issues, or download AERO directly from the GitHub repository. If you like this project, please leave a star on the repository!",
     pos: 'below'
   },
   {
     target: '#downloadBtn',
     icon: '<i class="fas fa-download"></i>',
-    title: 'Download GUST',
-    body: 'Once the source is loaded, click here to build and download your custom patched GUST. You must uncheck at least one patch to enable this button — if you want the unmodified build, use the <strong>Base GUST</strong> card on the home screen instead.',
+    title: 'Download AERO',
+    body: 'Once the source is loaded, click here to build and download your custom patched AERO. You must uncheck at least one patch to enable this button — if you want the unmodified build, use the <strong>Base AERO</strong> card on the home screen instead.',
     pos: 'below'
   },
   {
     icon: '<i class="fas fa-box-open"></i>',
     title: 'Quick Presets',
-    body: 'Need a fast start? Grab <strong>Base GUST</strong> straight from GitHub, or <strong>GUST Lite</strong> — a trimmed build with bloat already removed.',
+    body: 'Need a fast start? Grab <strong>Base AERO</strong> straight from GitHub, or <strong>AERO Lite</strong> — a trimmed build with bloat already removed.',
     pos: 'above',
     pad: 10,
     cloneSelector: '#homepagePresets .preset-card',
