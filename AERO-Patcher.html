@@ -1678,7 +1678,7 @@ function buildAndDownload() {
   const blob = new Blob([html], {type:'text/html'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'GUST-Patched.html';
+  a.download = 'AERO-Patched.html';
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
